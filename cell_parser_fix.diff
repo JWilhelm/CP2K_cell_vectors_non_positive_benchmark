@@ -1,0 +1,13 @@
+diff --git a/src/cell_methods.F b/src/cell_methods.F
+index 0ed068cd7..a43799b9f 100644
+--- a/src/cell_methods.F
++++ b/src/cell_methods.F
+@@ -521,7 +521,7 @@ CONTAINS
+       END IF
+ 
+       ! Convert read_mat or read_len and read_ang to actual cell%hmat
+-      IF (ANY(read_mat(:, :) > eps)) THEN
++      IF (ANY(ABS(read_mat(:, :)) > eps)) THEN
+          ! Make a warning before storing cell vectors that
+          ! do not form a triangular matrix.
+          IF (.NOT. canonicalize_cell .AND. &
