@@ -1,8 +1,8 @@
 # CP2K: valid cell vectors without a positive entry are rejected
 
-Benchmark for the CP2K pull request "Cell input: accept cell vectors A, B, C without a positive entry".
+Benchmark for the CP2K pull request "Accept cell vectors A, B, C that have no positive entry".
 
-PR: (link follows)
+PR: https://github.com/cp2k/cp2k/pull/6794
 
 ## Issue
 
